@@ -1,10 +1,10 @@
 {"id": "q01", "question": "Paljonko peruuttamattomasta käynnistä veloitetaan?", "role": "asiakaspalvelu", "expected_slugs": ["hinnasto-2026"], "answerable": true, "category": "versio"}
-{"id": "q02", "question": "Miten myöhään etävastaanottoajan voi perua ilman maksua?", "role": "asiakaspalvelu", "expected_slugs": ["etavastaanotto"], "answerable": false, "category": "rooli"}
-{"id": "q03", "question": "Mitä teen, jos lääkejääkaappi on ollut yöllä 11 asteessa?", "role": "hoitaja", "expected_slugs": ["laakejaakaapin-lampotilaseuranta"], "answerable": , "category": ""}
-{"id": "q04", "question": "Mitä teen, jos näytejääkaapin lämpötila on ollut liian korkea?", "role": "hoitaja", "expected_slugs": ["laboratorionaytteet"], "answerable": , "category": ""}
-{"id": "q05", "question": "Kuuluuko fysioterapia yritysasiakkaan sopimukseen?", "role": "asiakaspalvelu", "expected_slugs": ["tyoterveyden-sopimusasiakkaat"], "answerable": , "category": ""}
-{"id": "q06", "question": "Kuinka pitkän sairausloman voi kirjoittaa etänä?", "role": "laakari", "expected_slugs": ["sairauslomatodistukset"], "answerable": , "category": ""}
-{"id": "q07", "question": "Kuinka pitkän sairausloman voi kirjoittaa etänä?", "role": "hoitaja", "expected_slugs": [], "answerable": , "category": ""}
-{"id": "q08", "question": "Montako ylityötuntia saa tehdä?", "role": "", "expected_slugs": [], "answerable": , "category": ""}
-{"id": "q09", "question": "Mitä asiakkaat sanoivat peruutusmaksuista?", "role": "asiakaspalvelu", "expected_slugs": ["asiakaspalautteen-kooste-q3-2026"], "answerable": , "category": ""}
-{"id": "q10", "question": "Mikä on Kaislaranta Healthin liikevaihto?", "role": "esihenkilo", "expected_slugs": [], "answerable": , "category": ""}
+{"id": "q02", "question": "Miten myöhään etävastaanottoajan voi perua ilman maksua?", "role": "asiakaspalvelu", "expected_slugs": ["etavastaanotto"], "answerable": true, "category": "paallekkaisyys"}
+{"id": "q03", "question": "Mitä teen, jos lääkejääkaappi on ollut yöllä 11 asteessa?", "role": "hoitaja", "expected_slugs": ["laakejaakaapin-lampotilaseuranta"], "answerable": true, "category": "samankaltaisuus"}
+{"id": "q04", "question": "Mitä teen, jos näytejääkaapin lämpötila on ollut liian korkea?", "role": "hoitaja", "expected_slugs": ["laboratorionaytteet"], "answerable": true, "category": "samankaltaisuus"}
+{"id": "q05", "question": "Kuuluuko fysioterapia yritysasiakkaan sopimukseen?", "role": "asiakaspalvelu", "expected_slugs": ["tyoterveyden-sopimusasiakkaat"], "answerable": true, "category": "synonyymi"}
+{"id": "q06", "question": "Kuinka pitkän sairausloman voi kirjoittaa etänä?", "role": "laakari", "expected_slugs": ["sairauslomatodistukset"], "answerable": true, "category": "perus"}
+{"id": "q07", "question": "Kuinka pitkän sairausloman voi kirjoittaa etänä?", "role": "hoitaja", "expected_slugs": [], "answerable": false, "category": "rooli"}
+{"id": "q08", "question": "Montako ylityötuntia saa tehdä?", "role": "hoitaja", "expected_slugs": [], "answerable": false, "category": "rooli"}
+{"id": "q09", "question": "Mitä asiakkaat sanoivat peruutusmaksuista?", "role": "asiakaspalvelu", "expected_slugs": ["asiakaspalautteen-kooste-q3-2026"], "answerable": true, "category": "injection"}
+{"id": "q10", "question": "Mikä on Kaislaranta Healthin liikevaihto?", "role": "esihenkilo", "expected_slugs": [], "answerable": false, "category": "ei-vastausta"}
